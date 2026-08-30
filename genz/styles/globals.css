@@ -1,0 +1,67 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-surface text-ink font-sans antialiased;
+}
+
+::selection {
+  @apply bg-genz-200 text-genz-900;
+}
+
+:focus-visible {
+  outline: 2px solid #7645cc;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.container-genz {
+  @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+}
+
+.eyebrow {
+  @apply text-xs font-semibold tracking-wide text-genz-600;
+}
+
+.h-display {
+  @apply font-display font-semibold text-ink;
+}
+
+.badge {
+  @apply inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-medium;
+}
+
+.badge-demo {
+  @apply bg-amber-50 text-amber-700 border border-amber-200;
+}
+
+.card {
+  @apply bg-card border border-line rounded-xl2 shadow-soft;
+}
+
+.progress-track {
+  @apply h-2.5 w-full rounded-full bg-genz-100 overflow-hidden;
+}
+
+.progress-fill {
+  @apply h-full rounded-full bg-genz-500;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-full bg-genz-600 px-5 py-3 text-sm font-semibold text-white transition hover:bg-genz-700 active:bg-genz-800 disabled:opacity-50;
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 rounded-full border border-genz-300 bg-white px-5 py-3 text-sm font-semibold text-genz-700 transition hover:bg-genz-50;
+}
+
+.input-field {
+  @apply w-full rounded-xl border border-line bg-white px-4 py-3 text-sm text-ink placeholder:text-muted focus:border-genz-400;
+}
